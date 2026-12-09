@@ -1,0 +1,140 @@
+
+body{
+    padding: 0;
+    margin: 0;
+}
+
+.backgroundvideo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(40%) saturate(65%);
+}
+
+.startheadline{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100px;
+    color: aliceblue;
+    text-align: center;
+    margin-top: 170px;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.w{
+    color: aliceblue;
+}
+
+.begin{
+    background-color: #102B42;
+    border-radius: 20px;
+    border: dashed #C5AE86;
+    color: #E9DFC9;
+    font-size: 40px;
+    text-align: center;
+    border-width: 3px;
+    filter: brightness(90%);
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: 250px;
+    display: none;
+}
+
+.v{
+    font-size: 50px;
+    color: #E9DFC9;
+    text-align: center;
+    margin-top: 300px;
+}
+
+nav{
+    width: 100%;
+    height: 100px;
+    background-color: aliceblue;
+    box-shadow: 2px 2px 4px rgba(0,0,0,0.11);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    float: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li{
+    float: left;
+    list-style: none;
+    position: relative;
+}
+
+nav ul li a{
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    color: #102D43;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 28px;
+    display: block;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    color: #176B9B;
+}
+
+nav ul li ul{
+    display: none;
+    position: absolute;
+    background-color: aliceblue;
+    padding: 7px;
+    border-radius: 0px 0px 12px 12px;
+}
+
+nav ul li:hover ul{
+    display: block;
+}
+
+nav ul li ul li a{
+    padding: 16px 20px;
+    color: #102D43;
+    border-radius: 10px;
+}
+
+nav ul li ul li a:hover{
+    color: #176B9B;
+}
+
+.b{
+    font-size: 25px;
+    background-color: #E9DFC9;
+    color: #263D50;
+    width: 400px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 170px;
+    border-radius: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    height: 120px;
+    font-weight: bold;
+    border: solid #C5AE86;
+}
+
+.b:hover{
+    background-color: #C5AE86;
+    color: #263D50;
+    cursor: pointer;
+    transition: 0.3s;
+}
